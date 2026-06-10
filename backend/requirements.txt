@@ -1,0 +1,31 @@
+# ============================================================
+# LegalMind AI — Python Dependencies
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# ── Web Framework ─────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.6      # ASGI server with auto-reload
+python-multipart==0.0.12       # Required for file uploads (UploadFile)
+
+# ── Environment & Validation ──────────────────────────────────
+python-dotenv==1.0.1           # Loads .env into os.getenv()
+pydantic==2.9.2                # Request body validation (ships with FastAPI)
+
+# ── Document Processing ────────────────────────────────────────
+PyPDF2==3.0.1                  # PDF text extraction
+langchain-text-splitters==0.3.2  # RecursiveCharacterTextSplitter
+
+# ── RAG Pipeline ──────────────────────────────────────────────
+langchain==0.3.7
+langchain-google-genai==2.0.4  # Gemini LLM + embeddings via LangChain
+chromadb==0.5.18               # Local persistent vector database
+google-generativeai==0.8.3     # Gemini API client
+
+# ── Data Science ──────────────────────────────────────────────
+pandas==2.3.3                  # Data manipulation and aggregation
+numpy==1.26.4                  # Numerical computations and statistics
+
+# ── Machine Learning ──────────────────────────────────────────
+scikit-learn==1.5.2            # RandomForestClassifier, train_test_split
+joblib==1.4.2                  # Model serialization (save/load .pkl)

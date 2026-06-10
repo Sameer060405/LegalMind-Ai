@@ -1,0 +1,361 @@
+state,year,crime_type,cases_registered,cases_chargesheeted,cases_convicted
+Maharashtra,2018,Theft,18432,12103,5241
+Maharashtra,2018,Assault,9821,7234,3102
+Maharashtra,2018,Fraud,7654,5432,2341
+Maharashtra,2018,Robbery,4321,3012,1234
+Maharashtra,2018,Kidnapping,2341,1823,876
+Maharashtra,2018,Murder,1234,1102,921
+Maharashtra,2019,Theft,19234,12876,5543
+Maharashtra,2019,Assault,10234,7654,3342
+Maharashtra,2019,Fraud,8123,5876,2543
+Maharashtra,2019,Robbery,4532,3234,1342
+Maharashtra,2019,Kidnapping,2456,1934,934
+Maharashtra,2019,Murder,1321,1187,992
+Maharashtra,2020,Theft,16543,10987,4723
+Maharashtra,2020,Assault,8976,6543,2876
+Maharashtra,2020,Fraud,7432,5234,2234
+Maharashtra,2020,Robbery,3987,2765,1123
+Maharashtra,2020,Kidnapping,2134,1654,793
+Maharashtra,2020,Murder,1123,1001,843
+Maharashtra,2021,Theft,17654,11543,4987
+Maharashtra,2021,Assault,9432,6987,3012
+Maharashtra,2021,Fraud,7987,5654,2432
+Maharashtra,2021,Robbery,4234,2987,1213
+Maharashtra,2021,Kidnapping,2287,1776,854
+Maharashtra,2021,Murder,1198,1067,894
+Maharashtra,2022,Theft,20123,13456,5823
+Maharashtra,2022,Assault,10876,8123,3542
+Maharashtra,2022,Fraud,8765,6234,2712
+Maharashtra,2022,Robbery,4876,3432,1432
+Maharashtra,2022,Kidnapping,2543,1987,956
+Maharashtra,2022,Murder,1345,1198,1005
+Maharashtra,2023,Theft,21234,14234,6123
+Maharashtra,2023,Assault,11234,8432,3654
+Maharashtra,2023,Fraud,9123,6543,2843
+Maharashtra,2023,Robbery,5123,3654,1523
+Maharashtra,2023,Kidnapping,2654,2076,998
+Maharashtra,2023,Murder,1398,1245,1043
+Uttar Pradesh,2018,Theft,24321,15432,6234
+Uttar Pradesh,2018,Assault,14532,10234,4321
+Uttar Pradesh,2018,Fraud,8765,6123,2543
+Uttar Pradesh,2018,Robbery,7654,5432,2234
+Uttar Pradesh,2018,Kidnapping,5432,4123,1876
+Uttar Pradesh,2018,Murder,3456,3012,2543
+Uttar Pradesh,2019,Theft,25432,16234,6543
+Uttar Pradesh,2019,Assault,15123,10765,4523
+Uttar Pradesh,2019,Fraud,9123,6432,2654
+Uttar Pradesh,2019,Robbery,7987,5654,2345
+Uttar Pradesh,2019,Kidnapping,5643,4287,1954
+Uttar Pradesh,2019,Murder,3654,3187,2687
+Uttar Pradesh,2020,Theft,22345,14123,5734
+Uttar Pradesh,2020,Assault,13234,9234,3876
+Uttar Pradesh,2020,Fraud,8234,5787,2387
+Uttar Pradesh,2020,Robbery,7123,4987,2045
+Uttar Pradesh,2020,Kidnapping,4987,3765,1712
+Uttar Pradesh,2020,Murder,3234,2812,2367
+Uttar Pradesh,2021,Theft,23456,14876,6034
+Uttar Pradesh,2021,Assault,14123,9876,4134
+Uttar Pradesh,2021,Fraud,8654,6087,2498
+Uttar Pradesh,2021,Robbery,7432,5234,2145
+Uttar Pradesh,2021,Kidnapping,5234,3965,1803
+Uttar Pradesh,2021,Murder,3432,2987,2512
+Uttar Pradesh,2022,Theft,26543,17123,6987
+Uttar Pradesh,2022,Assault,15876,11234,4723
+Uttar Pradesh,2022,Fraud,9543,6765,2776
+Uttar Pradesh,2022,Robbery,8234,5876,2432
+Uttar Pradesh,2022,Kidnapping,5876,4432,2012
+Uttar Pradesh,2022,Murder,3876,3376,2843
+Uttar Pradesh,2023,Theft,27654,17876,7234
+Uttar Pradesh,2023,Assault,16234,11543,4876
+Uttar Pradesh,2023,Fraud,9876,6987,2865
+Uttar Pradesh,2023,Robbery,8543,6123,2534
+Uttar Pradesh,2023,Kidnapping,6123,4632,2103
+Uttar Pradesh,2023,Murder,4012,3498,2945
+Rajasthan,2018,Theft,12543,8234,3543
+Rajasthan,2018,Assault,7654,5432,2234
+Rajasthan,2018,Fraud,5432,3876,1654
+Rajasthan,2018,Robbery,3234,2345,987
+Rajasthan,2018,Kidnapping,2123,1634,743
+Rajasthan,2018,Murder,876,778,654
+Rajasthan,2019,Theft,13123,8654,3723
+Rajasthan,2019,Assault,7987,5676,2312
+Rajasthan,2019,Fraud,5654,4034,1723
+Rajasthan,2019,Robbery,3432,2487,1043
+Rajasthan,2019,Kidnapping,2245,1723,783
+Rajasthan,2019,Murder,923,819,688
+Rajasthan,2020,Theft,11234,7345,3145
+Rajasthan,2020,Assault,6876,4865,2012
+Rajasthan,2020,Fraud,4987,3543,1512
+Rajasthan,2020,Robbery,2987,2165,912
+Rajasthan,2020,Kidnapping,1934,1487,676
+Rajasthan,2020,Murder,798,709,595
+Rajasthan,2021,Theft,12034,7876,3365
+Rajasthan,2021,Assault,7234,5134,2123
+Rajasthan,2021,Fraud,5234,3723,1598
+Rajasthan,2021,Robbery,3123,2265,953
+Rajasthan,2021,Kidnapping,2034,1565,712
+Rajasthan,2021,Murder,845,751,630
+Rajasthan,2022,Theft,13876,9123,3934
+Rajasthan,2022,Assault,8234,5876,2432
+Rajasthan,2022,Fraud,5987,4265,1823
+Rajasthan,2022,Robbery,3654,2654,1112
+Rajasthan,2022,Kidnapping,2354,1812,823
+Rajasthan,2022,Murder,978,869,730
+Rajasthan,2023,Theft,14543,9543,4112
+Rajasthan,2023,Assault,8654,6123,2534
+Rajasthan,2023,Fraud,6234,4432,1897
+Rajasthan,2023,Robbery,3876,2812,1178
+Rajasthan,2023,Kidnapping,2478,1905,865
+Rajasthan,2023,Murder,1023,909,763
+Delhi,2018,Theft,16543,11234,4876
+Delhi,2018,Assault,8765,6543,2765
+Delhi,2018,Fraud,9876,7234,3123
+Delhi,2018,Robbery,5432,3987,1712
+Delhi,2018,Kidnapping,2876,2234,1023
+Delhi,2018,Murder,1098,987,823
+Delhi,2019,Theft,17234,11765,5123
+Delhi,2019,Assault,9123,6787,2876
+Delhi,2019,Fraud,10234,7543,3256
+Delhi,2019,Robbery,5654,4123,1776
+Delhi,2019,Kidnapping,2987,2312,1056
+Delhi,2019,Murder,1145,1028,858
+Delhi,2020,Theft,14876,10123,4398
+Delhi,2020,Assault,7987,5934,2512
+Delhi,2020,Fraud,9123,6654,2876
+Delhi,2020,Robbery,4987,3654,1567
+Delhi,2020,Kidnapping,2654,2056,943
+Delhi,2020,Murder,987,887,742
+Delhi,2021,Theft,15654,10654,4612
+Delhi,2021,Assault,8432,6234,2634
+Delhi,2021,Fraud,9543,6987,3012
+Delhi,2021,Robbery,5123,3765,1619
+Delhi,2021,Kidnapping,2776,2145,982
+Delhi,2021,Murder,1034,928,776
+Delhi,2022,Theft,18123,12345,5345
+Delhi,2022,Assault,9654,7234,3056
+Delhi,2022,Fraud,10876,7987,3456
+Delhi,2022,Robbery,5876,4312,1854
+Delhi,2022,Kidnapping,3123,2432,1112
+Delhi,2022,Murder,1198,1076,901
+Delhi,2023,Theft,19234,13123,5678
+Delhi,2023,Assault,10234,7654,3234
+Delhi,2023,Fraud,11234,8234,3567
+Delhi,2023,Robbery,6123,4487,1929
+Delhi,2023,Kidnapping,3234,2512,1148
+Delhi,2023,Murder,1245,1119,937
+Karnataka,2018,Theft,11234,7543,3234
+Karnataka,2018,Assault,6543,4765,2012
+Karnataka,2018,Fraud,5876,4234,1823
+Karnataka,2018,Robbery,3123,2265,976
+Karnataka,2018,Kidnapping,1876,1434,654
+Karnataka,2018,Murder,765,681,571
+Karnataka,2019,Theft,11876,7987,3412
+Karnataka,2019,Assault,6876,4987,2106
+Karnataka,2019,Fraud,6123,4412,1897
+Karnataka,2019,Robbery,3245,2345,1009
+Karnataka,2019,Kidnapping,1945,1487,677
+Karnataka,2019,Murder,798,710,595
+Karnataka,2020,Theft,10234,6876,2956
+Karnataka,2020,Assault,5987,4345,1834
+Karnataka,2020,Fraud,5432,3912,1681
+Karnataka,2020,Robbery,2876,2087,898
+Karnataka,2020,Kidnapping,1712,1309,595
+Karnataka,2020,Murder,698,620,520
+Karnataka,2021,Theft,10876,7312,3145
+Karnataka,2021,Assault,6234,4534,1912
+Karnataka,2021,Fraud,5654,4076,1752
+Karnataka,2021,Robbery,2987,2165,931
+Karnataka,2021,Kidnapping,1789,1369,622
+Karnataka,2021,Murder,732,650,545
+Karnataka,2022,Theft,12345,8312,3578
+Karnataka,2022,Assault,7123,5187,2190
+Karnataka,2022,Fraud,6432,4634,1994
+Karnataka,2022,Robbery,3345,2432,1047
+Karnataka,2022,Kidnapping,1987,1521,692
+Karnataka,2022,Murder,823,732,614
+Karnataka,2023,Theft,12987,8743,3765
+Karnataka,2023,Assault,7456,5423,2290
+Karnataka,2023,Fraud,6765,4876,2097
+Karnataka,2023,Robbery,3512,2554,1099
+Karnataka,2023,Kidnapping,2076,1589,723
+Karnataka,2023,Murder,856,761,638
+Tamil Nadu,2018,Theft,13234,8876,3823
+Tamil Nadu,2018,Assault,7123,5234,2212
+Tamil Nadu,2018,Fraud,6234,4512,1945
+Tamil Nadu,2018,Robbery,3432,2487,1071
+Tamil Nadu,2018,Kidnapping,1987,1523,693
+Tamil Nadu,2018,Murder,865,769,645
+Tamil Nadu,2019,Theft,13876,9234,3985
+Tamil Nadu,2019,Assault,7432,5476,2312
+Tamil Nadu,2019,Fraud,6543,4723,2034
+Tamil Nadu,2019,Robbery,3565,2576,1109
+Tamil Nadu,2019,Kidnapping,2056,1576,717
+Tamil Nadu,2019,Murder,898,799,670
+Tamil Nadu,2020,Theft,12123,8123,3498
+Tamil Nadu,2020,Assault,6543,4812,2032
+Tamil Nadu,2020,Fraud,5876,4256,1832
+Tamil Nadu,2020,Robbery,3123,2267,976
+Tamil Nadu,2020,Kidnapping,1823,1396,635
+Tamil Nadu,2020,Murder,776,690,578
+Tamil Nadu,2021,Theft,12765,8565,3692
+Tamil Nadu,2021,Assault,6876,5056,2134
+Tamil Nadu,2021,Fraud,6123,4432,1908
+Tamil Nadu,2021,Robbery,3234,2345,1010
+Tamil Nadu,2021,Kidnapping,1912,1465,666
+Tamil Nadu,2021,Murder,812,722,605
+Tamil Nadu,2022,Theft,14432,9678,4175
+Tamil Nadu,2022,Assault,7765,5712,2412
+Tamil Nadu,2022,Fraud,6876,4976,2143
+Tamil Nadu,2022,Robbery,3654,2654,1143
+Tamil Nadu,2022,Kidnapping,2145,1643,747
+Tamil Nadu,2022,Murder,912,811,680
+Tamil Nadu,2023,Theft,15123,10145,4378
+Tamil Nadu,2023,Assault,8123,5976,2523
+Tamil Nadu,2023,Fraud,7165,5176,2231
+Tamil Nadu,2023,Robbery,3812,2765,1191
+Tamil Nadu,2023,Kidnapping,2234,1712,778
+Tamil Nadu,2023,Murder,948,843,707
+Gujarat,2018,Theft,10543,7076,3054
+Gujarat,2018,Assault,5876,4298,1815
+Gujarat,2018,Fraud,6543,4712,2030
+Gujarat,2018,Robbery,2765,2007,865
+Gujarat,2018,Kidnapping,1543,1181,537
+Gujarat,2018,Murder,598,531,446
+Gujarat,2019,Theft,11087,7434,3208
+Gujarat,2019,Assault,6145,4492,1898
+Gujarat,2019,Fraud,6812,4901,2114
+Gujarat,2019,Robbery,2876,2087,899
+Gujarat,2019,Kidnapping,1601,1226,557
+Gujarat,2019,Murder,621,552,463
+Gujarat,2020,Theft,9765,6543,2823
+Gujarat,2020,Assault,5432,3971,1678
+Gujarat,2020,Fraud,6123,4412,1901
+Gujarat,2020,Robbery,2543,1845,795
+Gujarat,2020,Kidnapping,1423,1090,495
+Gujarat,2020,Murder,543,483,405
+Gujarat,2021,Theft,10234,6865,2965
+Gujarat,2021,Assault,5654,4134,1747
+Gujarat,2021,Fraud,6345,4567,1967
+Gujarat,2021,Robbery,2654,1925,829
+Gujarat,2021,Kidnapping,1487,1139,518
+Gujarat,2021,Murder,567,504,423
+Gujarat,2022,Theft,11543,7743,3341
+Gujarat,2022,Assault,6234,4561,1927
+Gujarat,2022,Fraud,7012,5050,2176
+Gujarat,2022,Robbery,2987,2169,934
+Gujarat,2022,Kidnapping,1654,1267,576
+Gujarat,2022,Murder,632,562,472
+Gujarat,2023,Theft,12087,8108,3500
+Gujarat,2023,Assault,6543,4787,2023
+Gujarat,2023,Fraud,7234,5209,2245
+Gujarat,2023,Robbery,3123,2267,977
+Gujarat,2023,Kidnapping,1723,1320,600
+Gujarat,2023,Murder,658,585,491
+West Bengal,2018,Theft,14321,9598,4143
+West Bengal,2018,Assault,8234,6023,2546
+West Bengal,2018,Fraud,5432,3912,1687
+West Bengal,2018,Robbery,4123,2993,1290
+West Bengal,2018,Kidnapping,2543,1949,887
+West Bengal,2018,Murder,1234,1098,921
+West Bengal,2019,Theft,14987,10041,4334
+West Bengal,2019,Assault,8612,6298,2661
+West Bengal,2019,Fraud,5654,4073,1756
+West Bengal,2019,Robbery,4298,3119,1345
+West Bengal,2019,Kidnapping,2612,2001,910
+West Bengal,2019,Murder,1276,1135,952
+West Bengal,2020,Theft,13123,8793,3797
+West Bengal,2020,Assault,7543,5521,2333
+West Bengal,2020,Fraud,4987,3591,1548
+West Bengal,2020,Robbery,3765,2732,1178
+West Bengal,2020,Kidnapping,2298,1762,801
+West Bengal,2020,Murder,1098,977,820
+West Bengal,2021,Theft,13876,9297,4014
+West Bengal,2021,Assault,7987,5845,2470
+West Bengal,2021,Fraud,5234,3769,1625
+West Bengal,2021,Robbery,3987,2893,1247
+West Bengal,2021,Kidnapping,2412,1851,841
+West Bengal,2021,Murder,1156,1028,862
+West Bengal,2022,Theft,15432,10340,4465
+West Bengal,2022,Assault,8876,6497,2747
+West Bengal,2022,Fraud,5765,4151,1790
+West Bengal,2022,Robbery,4345,3154,1360
+West Bengal,2022,Kidnapping,2612,2003,910
+West Bengal,2022,Murder,1287,1145,961
+West Bengal,2023,Theft,16123,10802,4666
+West Bengal,2023,Assault,9234,6757,2856
+West Bengal,2023,Fraud,5987,4311,1858
+West Bengal,2023,Robbery,4543,3298,1421
+West Bengal,2023,Kidnapping,2723,2088,949
+West Bengal,2023,Murder,1334,1187,996
+Andhra Pradesh,2018,Theft,9876,6618,2858
+Andhra Pradesh,2018,Assault,5543,4054,1714
+Andhra Pradesh,2018,Fraud,4876,3512,1513
+Andhra Pradesh,2018,Robbery,2654,1926,831
+Andhra Pradesh,2018,Kidnapping,1678,1286,585
+Andhra Pradesh,2018,Murder,723,643,539
+Andhra Pradesh,2019,Theft,10345,6931,2994
+Andhra Pradesh,2019,Assault,5765,4218,1784
+Andhra Pradesh,2019,Fraud,5087,3663,1579
+Andhra Pradesh,2019,Robbery,2765,2007,865
+Andhra Pradesh,2019,Kidnapping,1743,1336,607
+Andhra Pradesh,2019,Murder,752,669,561
+Andhra Pradesh,2020,Theft,9123,6112,2640
+Andhra Pradesh,2020,Assault,5123,3750,1585
+Andhra Pradesh,2020,Fraud,4543,3271,1410
+Andhra Pradesh,2020,Robbery,2456,1782,768
+Andhra Pradesh,2020,Kidnapping,1567,1201,546
+Andhra Pradesh,2020,Murder,656,584,490
+Andhra Pradesh,2021,Theft,9654,6468,2794
+Andhra Pradesh,2021,Assault,5345,3912,1654
+Andhra Pradesh,2021,Fraud,4765,3431,1479
+Andhra Pradesh,2021,Robbery,2565,1862,802
+Andhra Pradesh,2021,Kidnapping,1634,1253,569
+Andhra Pradesh,2021,Murder,687,611,512
+Andhra Pradesh,2022,Theft,10876,7287,3148
+Andhra Pradesh,2022,Assault,5987,4381,1852
+Andhra Pradesh,2022,Fraud,5234,3768,1624
+Andhra Pradesh,2022,Robbery,2876,2088,899
+Andhra Pradesh,2022,Kidnapping,1812,1389,632
+Andhra Pradesh,2022,Murder,765,681,571
+Andhra Pradesh,2023,Theft,11345,7601,3283
+Andhra Pradesh,2023,Assault,6234,4563,1929
+Andhra Pradesh,2023,Fraud,5432,3911,1686
+Andhra Pradesh,2023,Robbery,2987,2169,934
+Andhra Pradesh,2023,Kidnapping,1876,1438,654
+Andhra Pradesh,2023,Murder,793,705,591
+Madhya Pradesh,2018,Theft,11876,7957,3436
+Madhya Pradesh,2018,Assault,7234,5291,2237
+Madhya Pradesh,2018,Fraud,4987,3591,1548
+Madhya Pradesh,2018,Robbery,3876,2813,1213
+Madhya Pradesh,2018,Kidnapping,2345,1797,817
+Madhya Pradesh,2018,Murder,1098,977,820
+Madhya Pradesh,2019,Theft,12432,8330,3597
+Madhya Pradesh,2019,Assault,7543,5519,2334
+Madhya Pradesh,2019,Fraud,5212,3753,1618
+Madhya Pradesh,2019,Robbery,4034,2927,1262
+Madhya Pradesh,2019,Kidnapping,2432,1864,848
+Madhya Pradesh,2019,Murder,1134,1009,847
+Madhya Pradesh,2020,Theft,10987,7361,3179
+Madhya Pradesh,2020,Assault,6654,4870,2059
+Madhya Pradesh,2020,Fraud,4654,3351,1444
+Madhya Pradesh,2020,Robbery,3565,2587,1115
+Madhya Pradesh,2020,Kidnapping,2134,1636,743
+Madhya Pradesh,2020,Murder,987,878,737
+Madhya Pradesh,2021,Theft,11543,7734,3340
+Madhya Pradesh,2021,Assault,6987,5113,2162
+Madhya Pradesh,2021,Fraud,4876,3511,1513
+Madhya Pradesh,2021,Robbery,3723,2702,1165
+Madhya Pradesh,2021,Kidnapping,2234,1712,778
+Madhya Pradesh,2021,Murder,1034,920,771
+Madhya Pradesh,2022,Theft,12987,8701,3758
+Madhya Pradesh,2022,Assault,7654,5603,2370
+Madhya Pradesh,2022,Fraud,5345,3849,1659
+Madhya Pradesh,2022,Robbery,4123,2993,1290
+Madhya Pradesh,2022,Kidnapping,2432,1865,848
+Madhya Pradesh,2022,Murder,1134,1009,847
+Madhya Pradesh,2023,Theft,13543,9074,3919
+Madhya Pradesh,2023,Assault,7987,5848,2474
+Madhya Pradesh,2023,Fraud,5543,3991,1721
+Madhya Pradesh,2023,Robbery,4298,3119,1345
+Madhya Pradesh,2023,Kidnapping,2512,1927,876
+Madhya Pradesh,2023,Murder,1178,1048,879
